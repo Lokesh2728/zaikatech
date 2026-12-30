@@ -1,26 +1,33 @@
-ZAIKATECH — MULTI-PAGE WEBSITE
+ZAIKATECH WEBSITE — STRIPE PREPARATION
+Business: ZAIKA LLC (Utah domestic LLC)
+Brand: ZaikaTech
+Principal and mailing address: 7533 S Center View Ct, Suite 210, West Jordan, UT 84084, United States
+Customer support: info@zaikatech.online
+Pricing: Website Development $1,000 USD (listed scope) | Custom Development: individually quoted.
+Refund/cancellation eligibility and processing times are defined in each signed project agreement.
+Payment process chosen: online package purchase through Stripe Payment Links after the signed agreement.
 
-Open index.html in a browser after extracting the entire ZIP.
-To publish, upload all files and the assets folder together to your hosting directory.
-Do not separate the legal pages or assets from the website.
+DEPLOYMENT
+Extract this ZIP. Open index.html for a local preview.
+Upload index.html, all other HTML pages and the assets folder to your public hosting directory; keep README.txt for your internal reference.
+Use HTTPS and make all public pages available without a password.
 
-The site includes separate Privacy Policy, Terms & Conditions, Disclaimer,
-Payment/Cancellation/Refund Policy, Cookie & Tracking Notice, Accessibility Statement,
-and Legal Contact & Privacy Requests pages. All pricing and the original logo are preserved.
+STRIPE CONNECTION
+1. In Stripe Dashboard, use the actual legal entity type and name from the LLC certificate and submit IRS Letter 147C privately if requested for EIN verification. Do not publish the EIN, IRS letter, private identity records, or Stripe secret keys.
+2. Confirm your true physical operating address to Stripe; the documented address is the registered principal and mailing address and is not proof of where the majority of activity is conducted.
+3. Confirm the support email is monitored. Stripe recommends multiple direct contact methods, so add a genuine support telephone or live chat if available.
+4. Verify that the published service list, currency, business details and project agreement reflect actual operations. Confirm the policy text with US counsel and update actual hosting/processor, log retention and applicable state privacy practices before publishing.
+5. Create the $1,000 USD Website Development Stripe Payment Link and publish only after Stripe permits live payments. In assets/payment-links.js, fill the EMPTY website URL with the approved Stripe Payment Link (https://buy.stripe.com/...). It must match the signed agreement's total. For Custom Development or amounts different from the $1,000 package, issue a separate properly priced payment link or invoice rather than using the fixed-package link.
+6. Test the real checkout and customer communication, agreement acknowledgment, fulfillment, receipts and refunds. Be sure the amount and currency match the agreement. Keep payment secrets on the provider/backend only. The purchase-review page is not a payment processor.
+7. Add the live public website URL to Stripe. Stripe can request additional verification; approval is not guaranteed. Keep the website and policies accurate and current. Add accepted card logos only after the payment methods are confirmed.
+8. Confirm the signed project agreement clearly includes cancellation and refund eligibility, processing timelines, total price, digital delivery timeframe and any additional charges before payment.
 
-The enquiry form currently generates a local text-file brief, not a server submission.
+Official resources:
+https://docs.stripe.com/get-started/checklist/website
+https://support.stripe.com/questions/do-i-need-a-website-to-use-stripe
+https://support.stripe.com/questions/requirements-for-having-a-us-stripe-account
+https://docs.stripe.com/payment-links
+https://docs.stripe.com/refunds
+https://stripe.com/privacy
 
-LEGAL PUBLISHING CHECKLIST
-This is a draft for the current standalone HTML version, not a legal compliance certification.
-Before publishing: fill in operator legal name, address, effective date and monitored legal/privacy email;
-confirm hosting/CDN/server logs, retention periods, processors, locations and transfers, marketing practices,
-cookies and tracking, sale/sharing and applicable US/state privacy-law thresholds; revise all notices accordingly.
-If a contact form, analytics, customer account, payment or online booking is added, update policy disclosures
-and implement applicable consent, opt-out/Global Privacy Control, security and request-handling workflows.
-Verify scope, pricing, deposits, cancellation/refund terms and governing law with counsel; audit accessibility.
-US starting references (review applicability and current law):
-FTC: https://www.ftc.gov/business-guidance/resources/start-security-guide-business
-FTC COPPA: https://www.ftc.gov/legal-library/browse/rules/childrens-online-privacy-protection-rule-coppa
-CPPA: https://cppa.ca.gov/pdf/general_notices.pdf
-California Attorney General: https://oag.ca.gov/sites/all/files/agweb/pdfs/cybersecurity/making_your_privacy_practices_public.pdf
-DOJ accessibility: https://www.ada.gov/resources/web-guidance/
+No live Stripe Payment Links or payment credentials were supplied. The purchase buttons open a functioning order-review screen with a disabled payment button until links are configured.

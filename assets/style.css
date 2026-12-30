@@ -92,3 +92,25 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #f4
 
 .policy-article .policy-subheading{font-size:1.18rem;font-weight:700;margin:28px 0 8px;line-height:1.3;letter-spacing:-.018em;color:var(--ink)}
 .policy-article .policy-subheading:first-child{margin-top:0}
+
+/* Business identity, policy details and payment review */
+.footer-business{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;border-top:1px solid #dedee9;padding-top:18px;margin-top:18px;color:#363552;font-size:.9rem}
+.footer-business strong{display:block;font-size:.95rem;color:var(--ink);margin-bottom:3px}
+.footer-business a,.inline-policy,.price-note a{color:#a34811;text-decoration:underline;text-underline-offset:3px}
+.contact-business{margin-top:28px;padding-top:22px;border-top:1px solid #554f79;color:#c4bfd9;max-width:470px}
+.contact-business strong{display:block;color:white;margin-bottom:5px}.contact-business span{font-size:.86rem;color:#c4bfd9}.contact-business p{margin:3px 0 8px}.contact-business a{color:#ffc59d;text-decoration:underline;text-underline-offset:3px}
+.company-detail dl{display:grid;grid-template-columns:1fr 1.5fr;border-top:1px solid var(--line);margin:16px 0 28px}
+.company-detail dt,.company-detail dd{margin:0;padding:14px 0;border-bottom:1px solid var(--line)}
+.company-detail dt{font-weight:650;color:var(--ink);padding-right:20px}
+.checkout-main{background:#f8f8fc;min-height:70vh}.checkout-layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:24px;padding-top:45px;padding-bottom:64px}
+.checkout-card{background:white;border:1px solid #e0e0ec;border-radius:16px;padding:30px;min-width:0;display:flex;flex-direction:column;gap:15px}
+.checkout-card .eyebrow{margin-bottom:0}.checkout-card h2{font-size:2rem}.checkout-muted{color:var(--muted);font-size:.94rem}.checkout-price{display:flex;align-items:baseline;gap:9px;padding:12px 0;border-bottom:1px solid var(--line)}.checkout-price strong{font-size:2.9rem;letter-spacing:-.055em;line-height:1.1}.checkout-price span{font-size:.85rem;color:var(--muted)}
+.checkout-notice,.checkout-status{padding:16px 18px;border-radius:9px;background:#fff4e9;border:1px solid #f4d5b9;color:#74421e;font-size:.92rem}.checkout-status p,.checkout-notice p{margin-top:5px}
+.checkout-status.connected{background:#eef6ec;border-color:#c9ddc3;color:#2f5130}.checkout-card .btn{width:100%}.checkout-card .btn:disabled{opacity:.45;cursor:not-allowed;transform:none}.agreement-check{display:flex;align-items:flex-start;gap:10px;font-size:.89rem;color:var(--muted)}.agreement-check input{margin-top:4px;accent-color:#a34811;width:17px;height:17px;flex-shrink:0}.agreement-check a,.checkout-help a{color:#a34811;text-decoration:underline}.checkout-card .policy-back{margin-top:8px}
+@media(max-width:800px){.checkout-layout{grid-template-columns:1fr;padding-top:25px;padding-bottom:42px}.checkout-card{padding:22px}.footer-business{grid-template-columns:1fr;gap:14px}.company-detail dl{grid-template-columns:1fr}.company-detail dt{border-bottom:0;padding-bottom:0}.company-detail dd{padding-top:5px}}
+
+/* Two-package pricing layout */
+.price-grid.two-plans{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.two-plans .price-card{padding:35px}
+.two-plans .custom-card .price strong{font-size:clamp(2.1rem,3.4vw,3.1rem)}
+@media(max-width:850px){.price-grid.two-plans{grid-template-columns:1fr;gap:15px}.two-plans .price-card{padding:26px}}
